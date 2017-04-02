@@ -1,1 +1,1 @@
-Welcome to the DSBMC wiki!
+See http://freeshell.de/~mk/projects/dsbmc.html
